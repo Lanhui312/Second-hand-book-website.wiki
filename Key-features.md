@@ -25,10 +25,6 @@ This online platform is designed to facilitate buying and selling second-hand bo
 <li>List books with relevant name </li>
 </ul></li>
 
-<li>Transaction Management: <ul>
-<li>Secure payment gateway integration for seamless transactions.</li>
-</ul></li>
-
 <li>Rating and Reviews: <ul>
 <li>Users can leave reviews and ratings for books and sellers based on their experiences.</li>
 </ul></li>
