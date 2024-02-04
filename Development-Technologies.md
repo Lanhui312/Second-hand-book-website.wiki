@@ -1,6 +1,6 @@
 This is a web application based on Spring Boot and React. It uses Spring Boot and Mysql Database to create the Backend application (Restful web service API) and uses React.js to create the frontend application with Material UI and React Hooks with functional components. 
 
-#Backend 
+## Backend 
 
 <ul>
 <li>Spring Boot<ul>
@@ -10,7 +10,7 @@ This is a web application based on Spring Boot and React. It uses Spring Boot an
 <li>Supporting the usage of the frontend website</li></ul></li>
 </ul>
 
-#Frontend 
+## Frontend 
 
 <ul>
 <li>React<ul>
