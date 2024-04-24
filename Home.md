@@ -1,1 +1,1 @@
-Welcome to the Second-hand-book-website wiki!
+Welcome to the book-website wiki!
