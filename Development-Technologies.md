@@ -3,8 +3,12 @@ This is a web application based on Spring Boot and React. It uses Spring Boot an
 ## Backend 
 
 <ul>
-<li>Spring Boot<ul>
-<li>The backend part which receives and processes the requests</li></ul></li>
+<li>Spring Boot Version: 3.2.5, Maven project, with Java 17
+<ul>
+<li>The backend part which receives and processes the requests</li>
+<li>It provides many useful dependencies such as MySQL Drive, Spring Security, Spring Boot DevTools, Spring Web, Spring Data JPA, Validation
+</ul>
+</li>
 <li>Mysql<ul>
 <li>The place where all the information about the users and books are stored</li>
 <li>Supporting the usage of the frontend website</li></ul></li>
