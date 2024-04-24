@@ -13,10 +13,21 @@ This is a web application based on Spring Boot and React. It uses Spring Boot an
 ## Frontend 
 
 <ul>
-<li>React<ul>
+<li>React
+<ul>
 <li>The frontend that sends the request to the backend</li>
-<li>Provided react hooks such as useState, useEffect with the function components to simplify the design of the frontend</li></ul></li>
-<li>Material UI<ul>
-<li>Provides many pre-designed UI</li></ul></li>
+<li>Provided react hooks such as useState, useEffect with the function components to simplify the design of the frontend</li>
+</ul>
+</li>
+<li>Material UI
+<ul>
+<li>Provides many pre-designed UI</li>
+</ul>
+</li>
+<li>TailWind
+<ul>
+<li>Provides many pre-designed pages and functionalities such as a navigation bar, and product category with filter</li>
+</ul>
+</li>
 </ul>
 
