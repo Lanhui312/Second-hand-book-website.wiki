@@ -16,7 +16,11 @@ Postconditions: The user is signed out and no longer has access to their account
 </td></tr>
 
 <tr><td>Create Account</td>
-<td>The Create Account use case allows the User to create buyer and seller user accounts, using entered user information. Once the account has been created, the User is signed in</td></tr>
+<td>Description: Enables users to create buyer and seller accounts by providing necessary user information. After creating an account, the user is automatically signed in.<br/><br/>
+
+Preconditions: None.<br/>
+Postconditions: Upon successful account creation, the user is signed in.
+</td></tr>
 
 <tr><td>Browse List of Book</td>
 <td>The Browse List of Books use case allows the User to browse books currently available, that some other user is selling. The User may search for a specific book, or genre or look through all available books. The User can click on the book item card and look at detailed information about the book and reviews of the book.<br></br><br></br>
