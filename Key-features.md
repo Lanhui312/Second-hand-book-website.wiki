@@ -57,7 +57,9 @@ This online platform is designed to facilitate buying and selling books, promoti
 </ol></ul></li>
 
 <li>AI chatbot <ul>
-<li>A simple AI-powered chatbot that can communicate with the user to provide information about the website and some basic information about certain books </li>
+<li>A simple AI-powered chatbot is integrated into the website to communicate with users.</li>
+<li>The chatbot provides information about the website and answers basic questions about certain books.</li>
+<li>Powered by OpenAI, the chatbot can provide general information about books and specific details provided in the knowledge file. </li>
 </ul></li>
 
 </ol>
