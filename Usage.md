@@ -23,15 +23,23 @@ Postconditions: Upon successful account creation, the user is signed in.
 </td></tr>
 
 <tr><td>Browse List of Book</td>
-<td>The Browse List of Books use case allows the User to browse books currently available, that some other user is selling. The User may search for a specific book, or genre or look through all available books. The User can click on the book item card and look at detailed information about the book and reviews of the book.<br></br><br></br>
+<td>Description: Allows users to browse through the available books being sold by other users. Users can search for specific books or genres and view detailed information and reviews for each book.<br/><br/>
+
+Preconditions: None.<br/>
+Postconditions: Users can view detailed information and reviews for each book.
 </td></tr>
 
 <tr><td>Upload New Book</td>
-<td>The Upload New Book use case allows the Seller to upload the book they want to sell. The seller must provide detailed information about the book such as title, author, genre, price etc. The seller also needs to include an image of the book to check for conditions and give a brief overview to the buyer who is searching for the book. The User can enter a price they want to sell the book for<br></br><br></br>
+<td>Description: Enables sellers to upload books they want to sell. Sellers must provide detailed information about the book, including title, author, genre, price, and image. This information helps potential buyers make informed decisions. The seller can delete books at anytime<br></br><br></br>
 
-To upload a new book, the seller must be signed in (see the Sign In use case). And they can delete the item at anytime.
+Preconditions: Sellers must be signed in.<br/>
+Postconditions: The uploaded book is listed for sale on the website.
 </td></tr>
 
 <tr><td>Delete Book Uploaded</td>
-<td>The Delete Book Uploaded use case allows the User to delete the uploaded book. As the User chooses to delete the book, all information related to the book will be deleted including the image of the book, and the seller will have to upload it again if they want to sell it again. </td></tr>
+<td>Description: Allows users to delete books they have uploaded for sale. Deleting a book removes all associated information, including the book's image.<br/><br/>
+ 
+Preconditions: The user must be signed in.<br/>
+Postconditions: The book is removed from the website, and all related information is deleted.
+</td></tr>
 </table>
