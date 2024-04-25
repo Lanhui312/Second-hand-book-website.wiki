@@ -2,14 +2,18 @@ These are some usages of the website
 
 <table>
 <tr><td>Sign In</td>
-<td>Description: Allows the user to authenticate themselves to the system. Existing users provide a username and password, while new users can create an account.<br/>
+<td>Description: Allows the user to authenticate themselves to the system. Existing users provide a username and password, while new users can create an account.<br/><br/>
 
 Preconditions: None.<br/>
 Postconditions: Upon successful authentication, the user gains access to their account.<br/>
 </td></tr>
 
 <tr><td>Sign Out</td>
-<td>The SignOut use case allows the User to indicate that he or she no longer wants to use the system. The User's account remains unchanged (that is, it is not removed)</td></tr>
+<td>Description: Allows the user to indicate that they no longer want to use the system. The user's account remains unchanged.<br/><br/>
+
+Preconditions: The user must be signed in.<br/>
+Postconditions: The user is signed out and no longer has access to their account until they sign in again.<br/>
+</td></tr>
 
 <tr><td>Create Account</td>
 <td>The Create Account use case allows the User to create buyer and seller user accounts, using entered user information. Once the account has been created, the User is signed in</td></tr>
